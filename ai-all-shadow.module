@@ -1,0 +1,11 @@
+#!url=https://raw.githubusercontent.com/songyp0505/shadowrocket-ai-check/main/ai-all-shadow.module
+#!name=AI解锁检测
+#!desc=添加此模块后，点击小火箭首页右上角➕，类型选Subscribe，在URL填入http://www.ai-allshadow.com 后保存，以后检测只需刷新该订阅即可。检测 ChatGPT / Claude / Gemini / Grok。
+#!author=Muse
+
+[Script]
+
+AI解锁检测 = type=http-request,pattern=^https?:\/\/(www\.)?ai-allshadow\.com,script-path=https://raw.githubusercontent.com/songyp0505/shadowrocket-ai-check/main/ai-all-shadow.js
+
+[MITM]
+hostname = %APPEND% www.ai-allshadow.com, ai-allshadow.com
